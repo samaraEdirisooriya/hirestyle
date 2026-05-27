@@ -1,0 +1,6 @@
+name = "hairstyle-worker"
+main = "src/index.js"
+compatibility_date = "2024-04-12"
+
+[ai]
+binding = "AI"
